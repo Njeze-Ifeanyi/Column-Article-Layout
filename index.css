@@ -108,3 +108,10 @@
     color:  #6366f1; 
     text-decoration: none; 
 }
+
+
+@media (max-width: 860px) {
+  .main-layout {
+    grid-template-columns: 2fr ;
+  }
+}
